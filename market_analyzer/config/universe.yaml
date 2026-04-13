@@ -1,0 +1,231 @@
+technology:
+  name: Tecnologia
+  etf: XLK
+  cycle_type: growth
+  tickers:
+  - ticker: AAPL
+    name: Apple
+  - ticker: MSFT
+    name: Microsoft
+  - ticker: NVDA
+    name: NVIDIA
+  - ticker: GOOGL
+    name: Alphabet
+  - ticker: META
+    name: Meta Platforms
+  - ticker: AVGO
+    name: Broadcom
+  - ticker: AMD
+    name: AMD
+  - ticker: CRM
+    name: Salesforce
+  - ticker: ORCL
+    name: Oracle
+  - ticker: ADBE
+    name: Adobe
+financials:
+  name: Financiero
+  etf: XLF
+  cycle_type: cyclical
+  tickers:
+  - ticker: JPM
+    name: JPMorgan Chase
+  - ticker: BAC
+    name: Bank of America
+  - ticker: WFC
+    name: Wells Fargo
+  - ticker: GS
+    name: Goldman Sachs
+  - ticker: MS
+    name: Morgan Stanley
+  - ticker: BLK
+    name: BlackRock
+  - ticker: V
+    name: Visa
+  - ticker: MA
+    name: Mastercard
+healthcare:
+  name: Salud
+  etf: XLV
+  cycle_type: defensive
+  tickers:
+  - ticker: UNH
+    name: UnitedHealth
+  - ticker: JNJ
+    name: Johnson & Johnson
+  - ticker: LLY
+    name: Eli Lilly
+  - ticker: PFE
+    name: Pfizer
+  - ticker: ABBV
+    name: AbbVie
+  - ticker: MRK
+    name: Merck
+  - ticker: TMO
+    name: Thermo Fisher
+energy:
+  name: Energia
+  etf: XLE
+  cycle_type: cyclical
+  tickers:
+  - ticker: XOM
+    name: ExxonMobil
+  - ticker: CVX
+    name: Chevron
+  - ticker: COP
+    name: ConocoPhillips
+  - ticker: SLB
+    name: Schlumberger
+  - ticker: EOG
+    name: EOG Resources
+consumer_discretionary:
+  name: Consumo Discrecional
+  etf: XLY
+  cycle_type: cyclical
+  tickers:
+  - ticker: AMZN
+    name: Amazon
+  - ticker: TSLA
+    name: Tesla
+  - ticker: HD
+    name: Home Depot
+  - ticker: MCD
+    name: McDonald's
+  - ticker: NKE
+    name: Nike
+  - ticker: SBUX
+    name: Starbucks
+consumer_staples:
+  name: Consumo Basico
+  etf: XLP
+  cycle_type: defensive
+  tickers:
+  - ticker: PG
+    name: Procter & Gamble
+  - ticker: KO
+    name: Coca-Cola
+  - ticker: PEP
+    name: PepsiCo
+  - ticker: WMT
+    name: Walmart
+  - ticker: COST
+    name: Costco
+industrials:
+  name: Industriales
+  etf: XLI
+  cycle_type: cyclical
+  tickers:
+  - ticker: CAT
+    name: Caterpillar
+  - ticker: BA
+    name: Boeing
+  - ticker: GE
+    name: GE Aerospace
+  - ticker: HON
+    name: Honeywell
+  - ticker: UPS
+    name: UPS
+  - ticker: RTX
+    name: Raytheon
+  - ticker: LMT
+    name: Lockheed Martin
+utilities:
+  name: Utilities
+  etf: XLU
+  cycle_type: defensive
+  tickers:
+  - ticker: NEE
+    name: NextEra Energy
+  - ticker: DUK
+    name: Duke Energy
+  - ticker: SO
+    name: Southern Company
+  - ticker: D
+    name: Dominion Energy
+real_estate:
+  name: Inmobiliario REITs
+  etf: XLRE
+  cycle_type: interest_sensitive
+  tickers:
+  - ticker: PLD
+    name: Prologis
+  - ticker: AMT
+    name: American Tower
+  - ticker: EQIX
+    name: Equinix
+  - ticker: SPG
+    name: Simon Property
+europe:
+  name: Europa Grandes Valores
+  etf: EZU
+  cycle_type: international
+  tickers:
+  - ticker: ASML
+    name: ASML Holding
+  - ticker: SAP
+    name: SAP SE
+  - ticker: NVO
+    name: Novo Nordisk
+  - ticker: TTE
+    name: TotalEnergies
+  - ticker: AZN
+    name: AstraZeneca
+  - ticker: SHEL
+    name: Shell
+  - ticker: UL
+    name: Unilever
+  - ticker: EADSF
+    name: Airbus
+ibex_proxies:
+  name: Mercado Espanol (ETFs/ADRs)
+  etf: EWP
+  cycle_type: international
+  tickers:
+  - ticker: EWP
+    name: iShares Spain ETF
+  - ticker: SAN
+    name: Banco Santander ADR
+  - ticker: BBVA
+    name: BBVA ADR
+  - ticker: TEF
+    name: Telefonica ADR
+  - ticker: REP
+    name: Repsol ADR
+  - ticker: ITX
+    name: Inditex ADR
+crypto_etfs:
+  name: Cripto ETFs Regulados
+  etf: IBIT
+  cycle_type: speculative
+  tickers:
+  - ticker: IBIT
+    name: iShares Bitcoin ETF
+  - ticker: FBTC
+    name: Fidelity Bitcoin ETF
+  - ticker: ETHA
+    name: iShares Ethereum ETF
+  - ticker: BITO
+    name: Bitcoin Strategy ETF
+thematic:
+  name: ETFs Tematicos
+  etf: QQQ
+  cycle_type: growth
+  tickers:
+  - ticker: SOXX
+    name: Semiconductores
+  - ticker: IBB
+    name: Biotech
+  - ticker: ICLN
+    name: Clean Energy
+  - ticker: IYT
+    name: Transporte USA
+  - ticker: JETS
+    name: Aerolineas
+  - ticker: ARKK
+    name: ARK Innovation
+  - ticker: XBI
+    name: Biotech S&P
+  - ticker: BOTZ
+    name: Robotica e IA
+  - ticker: HERO
+    name: Videojuegos

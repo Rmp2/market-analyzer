@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Analyzer — 13/04/2026 02:03</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         background: #0f1117; color: #e0e0e0; line-height: 1.6; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem; }
+  h1 { font-size: 1.8rem; font-weight: 600; color: #fff; margin-bottom: 0.3rem; }
+  h2 { font-size: 1.2rem; font-weight: 500; color: #ccc; margin: 2rem 0 1rem; border-bottom: 1px solid #333; padding-bottom: 0.5rem; }
+  h3 { font-size: 1rem; font-weight: 500; color: #bbb; margin-bottom: 0.5rem; }
+  .subtitle { color: #888; font-size: 0.9rem; margin-bottom: 2rem; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+  .card { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 10px; padding: 1.2rem; }
+  .metric-card { text-align: center; }
+  .metric-card .label { font-size: 0.75rem; color: #888; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.3rem; }
+  .metric-card .value { font-size: 1.8rem; font-weight: 600; }
+  .metric-card .sub { font-size: 0.8rem; color: #666; margin-top: 0.2rem; }
+  .green { color: #2ecc71; } .red { color: #e74c3c; } .amber { color: #f39c12; } .blue { color: #3498db; } .gray { color: #888; }
+  .signal-row { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 1rem; background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 8px; margin-bottom: 0.5rem; }
+  .signal-ticker { font-weight: 600; font-size: 1rem; min-width: 60px; }
+  .signal-badge { padding: 0.2rem 0.7rem; border-radius: 5px; font-size: 0.8rem; font-weight: 600; }
+  .badge-STRONG_LONG { background: #0d3320; color: #2ecc71; border: 1px solid #2ecc71; }
+  .badge-LONG { background: #0d2918; color: #27ae60; border: 1px solid #27ae60; }
+  .badge-NEUTRAL { background: #2a2500; color: #f39c12; border: 1px solid #f39c12; }
+  .badge-SHORT { background: #2a1010; color: #c0392b; border: 1px solid #c0392b; }
+  .badge-STRONG_SHORT { background: #3a0a0a; color: #e74c3c; border: 1px solid #e74c3c; }
+  .score-bar-wrap { flex: 1; margin: 0 1rem; height: 6px; background: #2a2d3a; border-radius: 3px; }
+  .score-bar { height: 100%; border-radius: 3px; transition: width 0.3s; }
+  .scenario-card { border-left: 4px solid; }
+  .price-levels { font-size: 0.8rem; color: #888; }
+  .price-levels span { margin-right: 1rem; }
+  .price-levels .entry { color: #3498db; }
+  .price-levels .stop { color: #e74c3c; }
+  .price-levels .target { color: #2ecc71; }
+  .condition-list { list-style: none; font-size: 0.85rem; margin-top: 0.8rem; }
+  .condition-list li { padding: 0.2rem 0; }
+  .cond-met::before { content: "✓ "; color: #2ecc71; }
+  .cond-fail::before { content: "✗ "; color: #e74c3c; }
+  .macro-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.8rem; }
+  .macro-item { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 8px; padding: 0.8rem; text-align: center; }
+  .macro-item .mk { font-size: 0.7rem; color: #666; text-transform: uppercase; }
+  .macro-item .mv { font-size: 1.2rem; font-weight: 600; margin: 0.2rem 0; }
+  .macro-item .ms { font-size: 0.75rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th { text-align: left; padding: 0.6rem 0.8rem; background: #12151e; color: #888; font-weight: 500; border-bottom: 1px solid #2a2d3a; }
+  td { padding: 0.6rem 0.8rem; border-bottom: 1px solid #1e2130; }
+  tr:hover td { background: #1e2130; }
+  .regime-badge { display: inline-block; padding: 0.3rem 0.8rem; border-radius: 5px; font-weight: 600; font-size: 0.85rem; }
+  footer { text-align: center; color: #444; font-size: 0.8rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #222; }
+  @media (max-width: 768px) { .grid-4, .grid-3 { grid-template-columns: repeat(2, 1fr); } .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>📊 Market Analyzer</h1>
+  <p class="subtitle">Informe generado el 13/04/2026 02:03 · Datos hasta 13/04/2026</p>
+
+  <!-- MACRO SNAPSHOT -->
+  <h2>🌍 Contexto Macroeconómico</h2>
+  <div class="grid-4">
+    <div class="card metric-card">
+      <div class="label">Score Macro</div>
+      <div class="value green">68/100</div>
+      <div class="sub">Positivo</div>
+    </div>
+    
+    <div class="card metric-card">
+      <div class="label">VIX</div>
+      <div class="value amber">19.2</div>
+      <div class="sub">NORMAL</div>
+    </div>
+    
+    
+    <div class="card metric-card">
+      <div class="label">Yield 10Y</div>
+      <div class="value blue">4.61%</div>
+      <div class="sub">Tesoro EE.UU.</div>
+    </div>
+    
+    
+    <div class="card metric-card">
+      <div class="label">Curva de Tipos</div>
+      <div class="value green">1.05%</div>
+      <div class="sub">NORMAL</div>
+    </div>
+    
+  </div>
+
+  <!-- RÉGIMEN DE MERCADO -->
+  <h2>🔭 Régimen de Mercado</h2>
+  <div class="card" style="border-left: 4px solid #2ecc71; margin-bottom: 1.5rem;">
+    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
+      <span style="font-size: 1.5rem;">🟢</span>
+      <div>
+        <span class="regime-badge" style="background: #2ecc7122; color: #2ecc71; border: 1px solid #2ecc71;">BULL_TREND</span>
+        <span style="margin-left: 0.8rem; font-size: 0.85rem; color: #888;">ADX: 28.8</span>
+        <span style="margin-left: 0.8rem; font-size: 0.85rem; color: #888;">VIX: 19.2</span>
+      </div>
+    </div>
+    <p style="color: #aaa; font-size: 0.9rem;">Tendencia alcista clara — ADX fuerte, precio sobre medias</p>
+  </div>
+
+  <!-- SEÑALES POR ACTIVO -->
+  <h2>📡 Señales por Activo</h2>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">HYG</span>
+    <span class="signal-badge badge-LONG">⬆ COMPRA</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 65.7%; background: #2ecc71;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">65.7/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $74.64</span>
+      <span class="stop">SL: $72.73</span>
+      <span class="target">TP: $78.47</span>
+      <span style="color: #666;">R:R 2.01x</span>
+    </div>
+  </div>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">SPY</span>
+    <span class="signal-badge badge-LONG">⬆ COMPRA</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 62.6%; background: #f39c12;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">62.6/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $335.34</span>
+      <span class="stop">SL: $322.47</span>
+      <span class="target">TP: $361.08</span>
+      <span style="color: #666;">R:R 2.0x</span>
+    </div>
+  </div>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">QQQ</span>
+    <span class="signal-badge badge-LONG">⬆ COMPRA</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 59.0%; background: #f39c12;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">59.0/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $323.2</span>
+      <span class="stop">SL: $304.94</span>
+      <span class="target">TP: $359.71</span>
+      <span style="color: #666;">R:R 2.0x</span>
+    </div>
+  </div>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">UUP</span>
+    <span class="signal-badge badge-SHORT">⬇ VENTA</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 44.2%; background: #e74c3c;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">44.2/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $27.96</span>
+      <span class="stop">SL: $28.28</span>
+      <span class="target">TP: $27.31</span>
+      <span style="color: #666;">R:R 2.04x</span>
+    </div>
+  </div>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">GLD</span>
+    <span class="signal-badge badge-NEUTRAL">➡ NEUTRAL</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 53.2%; background: #f39c12;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">53.2/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $182.74</span>
+      <span class="stop">SL: $173.6</span>
+      <span class="target">TP: $201.01</span>
+      <span style="color: #666;">R:R 2.0x</span>
+    </div>
+  </div>
+  
+  <div class="signal-row">
+    <span class="signal-ticker">TLT</span>
+    <span class="signal-badge badge-NEUTRAL">➡ NEUTRAL</span>
+    <div class="score-bar-wrap">
+      <div class="score-bar" style="width: 49.1%; background: #f39c12;"></div>
+    </div>
+    <span style="font-size: 0.85rem; min-width: 50px; text-align: right; color: #888;">49.1/100</span>
+    <div class="price-levels" style="min-width: 280px; text-align: right;">
+      <span class="entry">E: $93.37</span>
+      <span class="stop">SL: $88.7</span>
+      <span class="target">TP: $102.71</span>
+      <span style="color: #666;">R:R 2.0x</span>
+    </div>
+  </div>
+  
+
+  <!-- ESCENARIOS -->
+  <h2>🎯 Escenarios de Mercado</h2>
+  <div class="grid-3">
+    
+    <div class="card scenario-card" style="border-left-color: #2ecc71;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.8rem;">
+        <span style="font-size: 1.2rem;">🟢</span>
+        <span style="font-size: 1.5rem; font-weight: 700; color: #2ecc71;">53%</span>
+      </div>
+      <h3>Escenario Alcista</h3>
+      <p style="font-size: 0.8rem; color: #888; margin: 0.5rem 0 0.8rem;">El mercado retoma la tendencia alcista sostenida. Los catalizadores incluyen política monetaria acomodaticia, datos de crecimiento sólidos y rotación hacia activos de riesgo.</p>
+      <ul class="condition-list">
+        
+        <li class="cond-met">Macro score > 60 (68)</li>
+        
+        <li class="cond-fail">Tech score > 60 (53)</li>
+        
+        <li class="cond-met">Régimen alcista (BULL_TREND)</li>
+        
+        <li class="cond-met">VIX < 20 (19.2)</li>
+        
+      </ul>
+    </div>
+    
+    <div class="card scenario-card" style="border-left-color: #f39c12;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.8rem;">
+        <span style="font-size: 1.2rem;">🟡</span>
+        <span style="font-size: 1.5rem; font-weight: 700; color: #f39c12;">36%</span>
+      </div>
+      <h3>Escenario Base / Lateral</h3>
+      <p style="font-size: 0.8rem; color: #888; margin: 0.5rem 0 0.8rem;">Mercado lateral con alta dispersión sectorial. Sin catalizador claro para ruptura sostenida en ninguna dirección. Estrategias de rango y selección de activos individuales son preferidas.</p>
+      <ul class="condition-list">
+        
+        <li class="cond-fail">Macro score 40-65 (68)</li>
+        
+        <li class="cond-met">Tech score 40-65 (53)</li>
+        
+        <li class="cond-fail">Régimen lateral (BULL_TREND)</li>
+        
+      </ul>
+    </div>
+    
+    <div class="card scenario-card" style="border-left-color: #e74c3c;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.8rem;">
+        <span style="font-size: 1.2rem;">🔴</span>
+        <span style="font-size: 1.5rem; font-weight: 700; color: #e74c3c;">11%</span>
+      </div>
+      <h3>Escenario Bajista</h3>
+      <p style="font-size: 0.8rem; color: #888; margin: 0.5rem 0 0.8rem;">Deterioro de condiciones macro y financieras. Aversión al riesgo en aumento, flight-to-quality. Preservación de capital es la prioridad sobre generación de rendimiento.</p>
+      <ul class="condition-list">
+        
+        <li class="cond-fail">Macro score < 45 (68)</li>
+        
+        <li class="cond-fail">Tech score < 45 (53)</li>
+        
+        <li class="cond-fail">Régimen bajista (BULL_TREND)</li>
+        
+        <li class="cond-fail">VIX > 22 (19.2)</li>
+        
+      </ul>
+    </div>
+    
+  </div>
+
+  <!-- IMPLICACIONES POR CLASE DE ACTIVO -->
+  <h2>💼 Implicaciones por Clase de Activo</h2>
+  
+  <div class="grid-2">
+    
+    <div class="card">
+      <h3 style="text-transform: uppercase; font-size: 0.75rem; color: #666; margin-bottom: 0.4rem;">equities</h3>
+      <p style="font-size: 0.9rem;">OVERWEIGHT — favorece growth y small caps</p>
+    </div>
+    
+    <div class="card">
+      <h3 style="text-transform: uppercase; font-size: 0.75rem; color: #666; margin-bottom: 0.4rem;">bonds</h3>
+      <p style="font-size: 0.9rem;">UNDERWEIGHT — yields al alza en tramo largo</p>
+    </div>
+    
+    <div class="card">
+      <h3 style="text-transform: uppercase; font-size: 0.75rem; color: #666; margin-bottom: 0.4rem;">commodities</h3>
+      <p style="font-size: 0.9rem;">NEUTRAL a OVERWEIGHT — oro como cobertura</p>
+    </div>
+    
+    <div class="card">
+      <h3 style="text-transform: uppercase; font-size: 0.75rem; color: #666; margin-bottom: 0.4rem;">fx</h3>
+      <p style="font-size: 0.9rem;">USD neutro, divisas emergentes podrían apreciarse</p>
+    </div>
+    
+  </div>
+
+  <!-- BACKTESTING (si disponible) -->
+  
+  <h2>📈 Resultados de Backtesting (SPY)</h2>
+  <div class="grid-4">
+    <div class="card metric-card">
+      <div class="label">CAGR Estrategia</div>
+      <div class="value red">-5.3%</div>
+      <div class="sub">vs -5.3% B&H</div>
+    </div>
+    <div class="card metric-card">
+      <div class="label">Sharpe Ratio</div>
+      <div class="value red">-0.621</div>
+      <div class="sub">vs -0.355 B&H</div>
+    </div>
+    <div class="card metric-card">
+      <div class="label">Max Drawdown</div>
+      <div class="value red">-36.4%</div>
+      <div class="sub">vs -40.0% B&H</div>
+    </div>
+    <div class="card metric-card">
+      <div class="label">Win Rate</div>
+      <div class="value amber">22%</div>
+      <div class="sub">Profit Factor: 0.926</div>
+    </div>
+  </div>
+  
+
+  <!-- CORRELACIONES -->
+  
+
+  <footer>
+    Market Analyzer · Generado 13/04/2026 02:03 · Solo para fines informativos · No constituye asesoramiento de inversión
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,302 @@
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=67.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=55.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=63.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 02:58:14 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 02:58:14 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:58:14 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:58:15 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:58:15 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:58:15 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:58:15 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 02:58:15 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:58:15 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=67.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=55.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=63.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 02:59:12 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 02:59:12 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:13 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:13 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:13 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:13 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:13 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 02:59:13 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:59:13 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:59:13 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:13 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 02:59:14 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:14 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=62.2 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=67.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=55.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=63.5 | Precio=107.25 | Stop=104.58 | Target=112.59
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 02:59:24 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 02:59:24 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:24 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:24 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:24 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:24 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 02:59:24 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 02:59:24 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:59:24 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 02:59:25 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 02:59:25 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=60 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=49 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 03:33:57 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 03:33:57 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:33:57 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:33:57 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:33:57 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:33:57 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:33:57 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 03:33:57 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 03:33:57 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 03:33:58 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:33:58 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=60 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=49 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 03:34:16 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 03:34:16 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:34:17 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:34:17 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:34:17 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:34:17 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 03:34:17 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 03:34:17 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 03:34:17 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 03:34:17 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 03:34:17 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=60 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=49 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 11:00:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 11:00:32 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 11:00:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 11:00:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 11:00:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 11:00:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=-1.32 | CAGR=-10.2% | MaxDD=-21.0% | Trades=17
+2026-04-13 11:00:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 11:00:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 11:00:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 11:00:33 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:00:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=66 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=58 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 11:13:01 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 11:13:01 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 11:13:01 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 11:13:01 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 11:13:01 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 11:13:01 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 11:13:01 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 11:13:01 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 11:13:01 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 11:13:02 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 11:13:02 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=66 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=58 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 15:19:32 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 15:19:32 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:19:32 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:19:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:19:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:19:33 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:19:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 15:19:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 15:19:33 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 15:19:33 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:19:33 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120
+2026-04-13 15:23:41 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:41 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=57 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.signal_engine | TEST: LONG | Score=66 | Concordancia=60% | P=$107.25 | Stop=$104.58 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=53 | Concordancia=40% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.signal_engine | TEST: NEUTRAL | Score=58 | Concordancia=50% | P=$107.25 | Stop=$105.25 | TP=$111.26
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=44% | Base=37% | Bear=19%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=59% | Base=35% | Bear=6%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=5% | Base=30% | Bear=65%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=33% | Base=43% | Bear=24%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=36% | Base=41% | Bear=23%
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Curva invertida (-0.50%): ajustando probabilidades
+2026-04-13 15:23:42 | INFO     | src.analysis.scenario_builder | Escenarios: Bull=31% | Base=40% | Bear=29%
+2026-04-13 15:23:42 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:23:42 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:23:42 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:23:42 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:23:42 | INFO     | src.backtesting.backtest_runner | Backtest completado: Sharpe=0.08 | CAGR=4.4% | MaxDD=-9.3% | Trades=5
+2026-04-13 15:23:42 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 4 activos, 100d
+2026-04-13 15:23:42 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 15:23:42 | INFO     | src.analysis.correlation_engine | Matriz de correlación calculada: 3 activos, 100d
+2026-04-13 15:23:43 | INFO     | src.calendar.economic_calendar | Calendario: usando eventos recurrentes (sin conectividad)
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Posición abierta: LONG TEST x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Posición abierta: LONG SPY x5 @ $500.0 | Stop: $475.0 | Target: $550.0 | Riesgo: $125 | Potencial: $250
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Posición abierta: LONG AAPL x10 @ $100.0 | Stop: $90.0 | Target: $120.0 | Riesgo: $100 | Potencial: $200
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Posición abierta: LONG GLD x5 @ $180.0 | Stop: $170.0 | Target: $200.0 | Riesgo: $50 | Potencial: $100
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | [OK] Posición cerrada: LONG GLD | P&L: +8.3% ($+75) | Razón: TARGET
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Base de datos de posiciones inicializada
+2026-04-13 15:23:43 | INFO     | src.tracking.position_tracker | Posición abierta: LONG QQQ x3 @ $400.0 | Stop: $380.0 | Target: $440.0 | Riesgo: $60 | Potencial: $120

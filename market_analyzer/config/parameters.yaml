@@ -1,0 +1,161 @@
+# =============================================================================
+# PARÁMETROS DE INDICADORES TÉCNICOS
+# =============================================================================
+
+technical:
+  rsi:
+    period: 14
+    overbought: 70
+    oversold: 30
+    neutral_upper: 60
+    neutral_lower: 40
+
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+
+  bollinger:
+    period: 20
+    std_dev: 2.0
+    squeeze_threshold: 0.02   # BB Width < 2% = squeeze
+
+  sma:
+    short: 20
+    medium: 50
+    long: 200
+
+  ema:
+    short: 9
+    medium: 21
+
+  adx:
+    period: 14
+    trending_threshold: 25    # ADX > 25 = trending market
+    strong_trend: 40          # ADX > 40 = strong trend
+    ranging_threshold: 20     # ADX < 20 = ranging
+
+  atr:
+    period: 14
+    stop_multiplier: 2.0      # Stop-loss = entry - 2*ATR
+
+  stochastic:
+    k_period: 14
+    d_period: 3
+    overbought: 80
+    oversold: 20
+
+  volume:
+    avg_period: 20            # Volume moving average period
+
+# =============================================================================
+# SCORING Y SEÑALES
+# =============================================================================
+
+signals:
+  conviction_thresholds:
+    strong_long: 72           # Score > 72 = STRONG LONG (mas conservador)
+    long: 60                  # Score > 60 = LONG (mas conservador - reduce falsas senales)
+    neutral_upper: 55
+    neutral_lower: 45
+    short: 40                 # Score < 40 = SHORT (mas conservador)
+    strong_short: 28          # Score < 28 = STRONG SHORT
+
+  weights:
+    trend: 0.30               # Peso de la tendencia en el score
+    momentum: 0.25            # Peso del momentum
+    volatility: 0.20          # Peso del régimen de volatilidad
+    volume: 0.10              # Peso del volumen
+    macro: 0.15               # Peso del contexto macro
+
+# =============================================================================
+# RÉGIMEN DE MERCADO
+# =============================================================================
+
+regime:
+  vix_thresholds:
+    low_vol: 15               # VIX < 15 = baja volatilidad
+    normal: 20                # VIX 15-20 = normal
+    elevated: 30              # VIX 20-30 = elevada
+    crisis: 30                # VIX > 30 = crisis
+
+  regime_labels:
+    0: "BULL_TREND"
+    1: "RANGING"
+    2: "BEAR_STRESS"
+
+  hmm_states: 3
+
+# =============================================================================
+# ESCENARIOS DE MERCADO
+# =============================================================================
+
+scenarios:
+  bull:
+    name: "Escenario Alcista"
+    conditions:
+      macro_score_min: 60
+      tech_score_min: 60
+      vix_max: 20
+      yield_curve: "normal"    # 10y > 2y
+    base_probability: 0.35
+
+  base:
+    name: "Escenario Base / Lateral"
+    conditions:
+      macro_score_min: 40
+      macro_score_max: 65
+      tech_score_min: 40
+      tech_score_max: 65
+    base_probability: 0.40
+
+  bear:
+    name: "Escenario Bajista"
+    conditions:
+      macro_score_max: 45
+      tech_score_max: 45
+      vix_min: 22
+    base_probability: 0.25
+
+# =============================================================================
+# GESTIÓN DE RIESGO
+# =============================================================================
+
+risk:
+  max_position_size: 0.10     # Máximo 10% del portfolio por posición
+  max_portfolio_risk: 0.02    # Máximo 2% de riesgo del portfolio por trade
+  stop_loss_pct: 0.05         # Stop-loss por defecto: -5%
+  take_profit_multiplier: 2.0 # Take-profit = 2x el riesgo (ratio R:R 1:2)
+  max_correlated_positions: 3 # Máx posiciones con correlación > 0.7
+  volatility_lookback: 21     # Días para calcular volatilidad del activo
+
+# =============================================================================
+# BACKTESTING
+# =============================================================================
+
+backtesting:
+  initial_capital: 100000     # Capital inicial en USD
+  commission: 0.001           # 0.1% comisión por trade
+  slippage: 0.0005            # 0.05% slippage
+  train_pct: 0.70             # 70% datos para entrenamiento
+  min_periods: 252            # Mínimo 1 año de datos
+
+# =============================================================================
+# DATOS
+# =============================================================================
+
+data:
+  lookback_years: 5           # Años de datos históricos a descargar
+  cache_hours: 6              # Horas antes de refrescar caché
+  timezone: "UTC"
+  outlier_zscore: 3.0         # Z-score para detectar outliers
+  max_gap_days: 5             # Máximo gap temporal aceptable en días
+  frequency: "1d"             # Frecuencia de datos
+
+# =============================================================================
+# REPORTING
+# =============================================================================
+
+reporting:
+  output_dir: "reports"
+  max_report_age_days: 7

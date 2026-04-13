@@ -1,0 +1,93 @@
+# =============================================================================
+# ACTIVOS MONITORIZADOS
+# =============================================================================
+
+equities:
+  us_indices:
+    - ticker: "SPY"
+      name: "S&P 500 ETF"
+      sector: "broad_market"
+    - ticker: "QQQ"
+      name: "Nasdaq 100 ETF"
+      sector: "technology"
+    - ticker: "IWM"
+      name: "Russell 2000 ETF"
+      sector: "small_cap"
+    - ticker: "DIA"
+      name: "Dow Jones ETF"
+      sector: "broad_market"
+
+  sectors:
+    - ticker: "XLF"
+      name: "Financials"
+      sector: "financials"
+    - ticker: "XLE"
+      name: "Energy"
+      sector: "energy"
+    - ticker: "XLK"
+      name: "Technology"
+      sector: "technology"
+    - ticker: "XLV"
+      name: "Healthcare"
+      sector: "healthcare"
+
+  europe:
+    - ticker: "EZU"
+      name: "Eurozone ETF"
+      sector: "europe"
+    - ticker: "EWG"
+      name: "Germany ETF"
+      sector: "europe"
+
+bonds:
+  - ticker: "TLT"
+    name: "20+ Year Treasury"
+    type: "long_duration"
+  - ticker: "IEF"
+    name: "7-10 Year Treasury"
+    type: "mid_duration"
+  - ticker: "SHY"
+    name: "1-3 Year Treasury"
+    type: "short_duration"
+  - ticker: "HYG"
+    name: "High Yield Corp Bond"
+    type: "credit"
+  - ticker: "LQD"
+    name: "Investment Grade Corp"
+    type: "credit"
+
+commodities:
+  - ticker: "GLD"
+    name: "Gold ETF"
+    type: "precious_metals"
+  - ticker: "SLV"
+    name: "Silver ETF"
+    type: "precious_metals"
+  - ticker: "USO"
+    name: "Oil ETF"
+    type: "energy"
+  - ticker: "DBC"
+    name: "Commodity Index"
+    type: "broad_commodity"
+
+fx:
+  - ticker: "UUP"
+    name: "US Dollar Index"
+    type: "dollar"
+  - ticker: "FXE"
+    name: "Euro ETF"
+    type: "euro"
+
+volatility:
+  - ticker: "^VIX"
+    name: "CBOE VIX"
+    type: "volatility_index"
+
+macro_tickers:
+  yields:
+    - ticker: "^TNX"
+      name: "10Y Treasury Yield"
+    - ticker: "^TYX"
+      name: "30Y Treasury Yield"
+    - ticker: "^IRX"
+      name: "3M Treasury Yield"

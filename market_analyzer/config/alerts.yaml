@@ -1,0 +1,64 @@
+# =============================================================================
+# CONFIGURACIÓN DE ALERTAS -- Market Analyzer
+# Usuario Telegram: @DiegoMartinB
+# =============================================================================
+#
+# PASOS PARA ACTIVAR (5 minutos):
+#
+# PASO 1 -- Crear tu bot:
+#   a) Abre Telegram y busca: @BotFather
+#   b) Escribe: /newbot
+#   c) Nombre del bot: "Market Analyzer Diego"
+#   d) Username del bot: "market_diego_bot"  (debe acabar en 'bot')
+#   e) BotFather te dará un TOKEN como: 7123456789:AAFxxxxxxxxxxxxx
+#   f) Copia ese token abajo en el campo 'token'
+#
+# PASO 2 -- Obtener tu Chat ID:
+#   a) Busca en Telegram: @userinfobot
+#   b) Escríbele cualquier cosa (ej: "hola")
+#   c) Te responderá con tu ID: un número como 123456789
+#   d) Copia ese número abajo en 'chat_id'
+#
+# PASO 3 -- Activar:
+#   a) Cambia 'enabled: false' -> 'enabled: true'
+#   b) Guarda el archivo
+#   c) Ejecuta en terminal: python setup_telegram.py
+#      Recibirás un mensaje de prueba en @DiegoMartinB
+#
+# =============================================================================
+
+telegram:
+  enabled: false                        # <- Cambia a true tras rellenar token y chat_id
+  token: "PEGA_AQUI_TU_TOKEN"          # <- De @BotFather (ej: 7123456789:AAFxxxxxxxxx)
+  chat_id: "PEGA_AQUI_TU_CHAT_ID"     # <- De @userinfobot (ej: 123456789)
+  username: "@DiegoMartinB"
+
+# =============================================================================
+# UMBRALES DE ALERTAS
+# =============================================================================
+
+thresholds:
+  vix_alert: 25
+  vix_crisis: 32
+  opportunity_min_score: 72
+  macro_score_drop: 10
+  signal_change_only: true
+
+# =============================================================================
+# HORARIOS
+# =============================================================================
+
+schedule:
+  daily_summary: true
+  daily_summary_time: "08:30"
+  event_reminder_time: "20:00"
+  timezone: "Europe/Madrid"
+
+# =============================================================================
+# FILTROS
+# =============================================================================
+
+filters:
+  min_conviction_score: 60
+  alert_neutral_signals: false
+  only_actionable: true

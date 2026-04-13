@@ -1,0 +1,52 @@
+# =============================================================================
+# CONFIGURACION ALPACA MARKETS - Paper Trading Real
+# =============================================================================
+#
+# SETUP (5 minutos, completamente gratis):
+#
+# 1. Registrate en https://alpaca.markets  (no requiere tarjeta de credito)
+# 2. Ve a: Paper Trading -> API & OAuth -> Your API Keys
+# 3. Clic en "Generate New Key"
+# 4. Copia la API Key y el Secret Key abajo
+# 5. Ejecuta: python alpaca_broker.py --test
+#
+# Con Alpaca Paper Trading tienes:
+#   - $100,000 USD virtuales para practicar
+#   - Datos de mercado en tiempo real (retraso 15 min gratis, real-time con suscripcion)
+#   - Las mismas condiciones que el mercado real (slippage, liquidez)
+#   - Historial de operaciones descargable
+#   - API identica a la de trading real cuando quieras dar el salto
+#
+# =============================================================================
+
+# Paper Trading (GRATIS - empieza aqui)
+api_key:    "PEGA_AQUI_TU_API_KEY"       # Ej: PKxxxxxxxxxxxxxxxxxx
+secret_key: "PEGA_AQUI_TU_SECRET_KEY"    # Ej: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Entorno (no cambiar hasta tener experiencia con paper trading)
+environment: "paper"    # paper = dinero virtual | live = dinero real (NO cambiar todavia)
+
+# =============================================================================
+# CONFIGURACION DE EJECUCION
+# =============================================================================
+
+execution:
+  score_minimo: 60          # Score minimo para ejecutar una senal en Alpaca
+  max_posiciones: 6         # Maximo de posiciones simultaneas
+  riesgo_por_trade: 0.015   # 1.5% del portfolio por trade (conservador)
+  max_exposicion: 0.70      # Maximo 70% del capital invertido simultaneamente
+  usar_bracket_orders: true # Bracket = entrada + stop + target en una sola orden
+  
+# =============================================================================
+# NOTAS DE SEGURIDAD
+# =============================================================================
+#
+# NUNCA compartas este archivo ni subas tus credenciales a GitHub
+# El .gitignore ya esta configurado para excluir config/alpaca.yaml
+#
+# Diferencias Paper vs Real:
+#   Paper: sin dinero real, ejecuta en simulador de Alpaca
+#   Real:  usa dinero real, requiere verificacion de identidad en Alpaca
+#
+# Recomendacion: minimo 3 meses de paper trading antes de considerar live
+#
